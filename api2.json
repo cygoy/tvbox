@@ -338,25 +338,27 @@
 			"ext": "AppV7Dsx"
 		},
 		{
-			"key": "橘汁",
-			"name": "橘汁｜影视",
+			"key": "juzhi",
+			"name": "橘汁|影视",
 			"type": 3,
-			"api": "csp_AppDrama",
-			"jar": "https://jihulab.com/yoursmile77/TVBox/raw/master/Yoursmile.jar",
-			"searchable": 1,
-			"quickSearch": 1,
-			"filterable": 1,
+			"api": "csp_HBAppDramaCAT",
 			"ext": {
+				"host": "http://juziapp.hzhcbkj.cn",
+				"pkg": "com.asjdhjhd.mgd.p3",
 				"appName": "橘汁",
+				"version": "3.0.7.0",
+				"decrypt": "1",
 				"publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCr8SzZhjYy+rsya1K09t8d2K50pWFoBkgUqMpKOiW+3IEVKd4eTdvg9RSOjQ82kypL6R9BnsmrS1V8s4PVDwjQbUtYhTPPC9Hz16qY7rpD6m0d2vr09/UpWQ5uOy9PR0QTrsioveZ+DIe9jc3C+zBCu/kZSY/R8stwJoiitki3gwIDAQAB",
 				"dataKey": "ZU1DSFFWNENKMDYXVUQRN0ZJDUC4PQ==",
 				"dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E",
-				"pkg": "com.asjdhjhd.mgd.p3",
-				"host": "",
-				"site": "https://123-1349250429.cos.ap-shanghai.myqcloud.com/app.txt",
-				"version": "3.0.7.0",
-				"decrypt": "1"
-			}
+				"site": "https://1848463092.cdn.123clouddisk.com/1848463092/cct/az.txt",
+				"categories": "20:电影,21:剧集,22:综艺,23:动漫,24:短剧,25:直播,26:漫剧"
+			},
+			"style": {
+				"type": "rect",
+				"ratio": 0.75
+			},
+			"jar": "https://github.com/ls125781003/tbapi1/raw/refs/heads/main/XHB/custom_spider_cat.jar"
 		},
 		{
 			"key": "橘汁影视",
@@ -398,6 +400,7 @@
 			"searchable": 1,
 			"quickSearch": 1,
 			"filterable": 1,
+			"ext": "Juzhi",
 			"jar": "https://github.com/ls125781003/tbapi1/raw/refs/heads/main/AW/spider.jar"
 		},
 		{
