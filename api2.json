@@ -369,17 +369,6 @@
 			"jar": "https://github.com/cxelva/xpg/raw/refs/heads/main/xpg.jar"
 		},
 		{
-			"key": "Juzhi",
-			"name": "AW橘汁｜影视",
-			"type": 3,
-			"api": "csp_JuzhiAmns",
-			"searchable": 1,
-			"quickSearch": 1,
-			"filterable": 1,
-			"ext": "Juzhi",
-			"jar": "https://github.com/ls125781003/tbapi1/raw/refs/heads/main/AW/spider.jar"
-		},
-		{
 			"key": "juzi",
 			"name": "XHB橘汁｜影视",
 			"type": 3,
@@ -389,6 +378,27 @@
 				"ratio": 0.75
 			},
 			"jar": "https://github.com/ls125781003/tbapi1/raw/refs/heads/main/XHB/custom_spider_cat.jar"
+		},
+		{
+			"key": "AppPtbJuzhi",
+			"name": "AW橘汁｜影视",
+			"type": 3,
+			"api": "csp_AppPtbAmns",
+			"searchable": 1,
+			"quickSearch": 1,
+			"filterable": 1,
+			"ext": "Juzhi",
+			"jar": "https://github.com/ls125781003/tbapi1/raw/refs/heads/main/AW/spider.jar"
+		},
+		{
+			"key": "AppMq",
+			"name": "AW梦栖｜影视",
+			"type": 3,
+			"api": "csp_AppMqAmns",
+			"searchable": 1,
+			"quickSearch": 1,
+			"filterable": 1,
+			"jar": "https://github.com/ls125781003/tbapi1/raw/refs/heads/main/AW/spider.jar"
 		},
 		{
 			"key": "咕噜",
