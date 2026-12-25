@@ -1,5 +1,5 @@
 {
-	"spider": "https://github.com/cygoy/tvbox/raw/main/jar/mi-0508.jar",
+	"spider": "https://github.com/cygoy/tvbox/raw/main/ok.png",
 	"sites": [
 		{
 			"key": "csp_Jpys",
@@ -11,212 +11,264 @@
 			"quickSearch": 1,
 			"filterable": 1,
 			"ext": "https://ndhfiohk.com"
+		},
+		{
+			"key": "半日99",
+			"name": "半日｜影视",
+			"type": 3,
+			"api": "csp_App99",
+			"jar": "https://github.com/qist/tvbox/raw/refs/heads/master/jar/spider.jar",
+			"searchable": 1,
+			"quickSearch": 1,
+			"filterable": 1,
+			"ext": {
+				"host": "http://103.217.190.91:19987/app/bn",
+				"LoginPath": "/app/log",
+				"version": "",
+				"appkey": "24d625a8a29b4700a1a294c6f3b29e2c",
+				"versionName": "3.5.8",
+				"name": "半日闲",
+				"package": "com.yf.lelian",
+				"buildNumber": "2001",
+				"buildSignature": "A40DA80A59D170CAA950CF15C18C454D47A39B26989D8B640ECD745BA71BF5DC"
+			}
+		},
+		{
+			"key": "苹果",
+			"name": "苹果｜影视",
+			"type": 3,
+			"api": "csp_AppDrama",
+			"jar": "https://github.com/cygoy/tvbox/raw/refs/heads/main/xm_spider.jar",
+			"searchable": 1,
+			"quickSearch": 1,
+			"filterable": 1,
+			"ext": {
+				"appName": "小苹果",
+				"commonKey": "ed5fdsgucxumegqa",
+				"publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB",
+				"dataKey": "S0VNDTJHOFHHCNMRAW5IV2TOS2PBPQ==",
+				"dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E",
+				"pkg": "com.juechufsh.android.xpg1",
+				"host": "",
+				"site": "https://xpgandroid03-1372779881.cos.ap-beijing.myqcloud.com/app_xpg_android.txt",
+				"version": "1.0.0.3",
+				"decrypt": "0"
+			}
+		},
+		{
+			"key": "juzi",
+			"name": "XHB橘汁｜影视",
+			"type": 3,
+			"api": "csp_HBJuZhiCAT",
+			"style": {
+				"type": "rect",
+				"ratio": 0.75
+			},
+			"jar": "https://github.com/ls125781003/tbapi1/raw/refs/heads/main/XHB/custom_spider_cat.jar"
+		},
+		{
+			"key": "AppPtbJuzhi",
+			"name": "AW橘汁｜影视",
+			"type": 3,
+			"api": "csp_AppPtbAmns",
+			"searchable": 1,
+			"quickSearch": 1,
+			"filterable": 1,
+			"ext": "Juzhi",
+			"jar": "https://github.com/ls125781003/tbapi1/raw/refs/heads/main/AW/spider.jar"
+		},
+		{
+			"key": "AppMq",
+			"name": "AW梦栖｜影视",
+			"type": 3,
+			"api": "csp_AppMqAmns",
+			"searchable": 1,
+			"quickSearch": 1,
+			"filterable": 1,
+			"ext": "Juzhi",
+			"jar": "https://github.com/ls125781003/tbapi1/raw/refs/heads/main/AW/spider.jar"
+		},
+		{
+			"key": "咕噜",
+			"name": "咕噜｜影视",
+			"type": 3,
+			"api": "csp_Gulu",
+			"jar": "https://github.com/ls125781003/tbapi1/raw/refs/heads/main/XS/spider.jar",
+			"searchable": 1,
+			"quickSearch": 1,
+			"filterable": 1
+		},
+		{
+			"name": "巴士｜動漫",
+			"searchable": 1,
+			"quickSearch": 1,
+			"filterable": 1,
+			"key": "csp_Dm84",
+			"type": 3,
+			"api": "csp_Dm84",
+			"jar": "https://github.com/ls125781003/tbapi1/raw/refs/heads/main/FM/spider.jar",
+			"ext": "https://dm84.net"
+		},
+		{
+			"name": "Dm84｜動漫",
+			"searchable": 1,
+			"quickSearch": 1,
+			"filterable": 1,
+			"key": "Dm84",
+			"type": 3,
+			"api": "csp_Dm84Guard",
+			"jar": "https://github.com/ls125781003/tbapi1/raw/refs/heads/main/FTY/spider.jar"
 		}
 	],
-	"doh": [
+	"parses": [
 		{
-			"name": "Google",
-			"url": "https://dns.google/dns-query",
-			"ips": [
-				"8.8.4.4",
-				"8.8.8.8"
-			]
+			"name": "Web聚合",
+			"type": 3,
+			"url": "Web"
 		},
 		{
-			"name": "Cloudflare",
-			"url": "https://cloudflare-dns.com/dns-query",
-			"ips": [
-				"1.1.1.1",
-				"1.0.0.1",
-				"2606:4700:4700::1111",
-				"2606:4700:4700::1001"
-			]
+			"name": "Json聚合",
+			"type": 3,
+			"url": "Demo"
 		},
 		{
-			"name": "AdGuard",
-			"url": "https://dns.adguard.com/dns-query",
-			"ips": [
-				"94.140.14.140",
-				"94.140.14.141"
-			]
-		},
-		{
-			"name": "DNSWatch",
-			"url": "https://resolver2.dns.watch/dns-query",
-			"ips": [
-				"84.200.69.80",
-				"84.200.70.40"
-			]
-		},
-		{
-			"name": "Quad9",
-			"url": "https://dns.quad9.net/dns-quer",
-			"ips": [
-				"9.9.9.9",
-				"149.112.112.112"
-			]
-		}
-	],
-	"ijk": [
-		{
-			"group": "软解码",
-			"options": [
-				{
-					"category": 4,
-					"name": "opensles",
-					"value": "0"
-				},
-				{
-					"category": 4,
-					"name": "overlay-format",
-					"value": "842225234"
-				},
-				{
-					"category": 4,
-					"name": "framedrop",
-					"value": "1"
-				},
-				{
-					"category": 4,
-					"name": "soundtouch",
-					"value": "1"
-				},
-				{
-					"category": 4,
-					"name": "start-on-prepared",
-					"value": "1"
-				},
-				{
-					"category": 1,
-					"name": "http-detect-range-support",
-					"value": "0"
-				},
-				{
-					"category": 1,
-					"name": "fflags",
-					"value": "fastseek"
-				},
-				{
-					"category": 2,
-					"name": "skip_loop_filter",
-					"value": "48"
-				},
-				{
-					"category": 4,
-					"name": "reconnect",
-					"value": "1"
-				},
-				{
-					"category": 4,
-					"name": "enable-accurate-seek",
-					"value": "0"
-				},
-				{
-					"category": 4,
-					"name": "mediacodec",
-					"value": "0"
-				},
-				{
-					"category": 4,
-					"name": "mediacodec-auto-rotate",
-					"value": "0"
-				},
-				{
-					"category": 4,
-					"name": "mediacodec-handle-resolution-change",
-					"value": "0"
-				},
-				{
-					"category": 4,
-					"name": "mediacodec-hevc",
-					"value": "0"
-				},
-				{
-					"category": 1,
-					"name": "dns_cache_timeout",
-					"value": "600000000"
+			"name": "云",
+			"type": 0,
+			"url": "https://yparse.ik9.cc/index.php?url=",
+			"ext": {
+				"flag": [
+					"qq",
+					"腾讯",
+					"qiyi",
+					"爱奇艺",
+					"奇艺",
+					"youku",
+					"优酷",
+					"mgtv",
+					"芒果",
+					"letv",
+					"乐视",
+					"pptv",
+					"PPTV",
+					"sohu",
+					"bilibili",
+					"哔哩哔哩",
+					"哔哩"
+				],
+				"header": {
+					"User-Agent": "okhttp/4.1.0"
 				}
-			]
+			}
 		},
 		{
-			"group": "硬解码",
-			"options": [
-				{
-					"category": 4,
-					"name": "opensles",
-					"value": "0"
-				},
-				{
-					"category": 4,
-					"name": "overlay-format",
-					"value": "842225234"
-				},
-				{
-					"category": 4,
-					"name": "framedrop",
-					"value": "1"
-				},
-				{
-					"category": 4,
-					"name": "soundtouch",
-					"value": "1"
-				},
-				{
-					"category": 4,
-					"name": "start-on-prepared",
-					"value": "1"
-				},
-				{
-					"category": 1,
-					"name": "http-detect-range-support",
-					"value": "0"
-				},
-				{
-					"category": 1,
-					"name": "fflags",
-					"value": "fastseek"
-				},
-				{
-					"category": 2,
-					"name": "skip_loop_filter",
-					"value": "48"
-				},
-				{
-					"category": 4,
-					"name": "reconnect",
-					"value": "1"
-				},
-				{
-					"category": 4,
-					"name": "enable-accurate-seek",
-					"value": "0"
-				},
-				{
-					"category": 4,
-					"name": "mediacodec",
-					"value": "1"
-				},
-				{
-					"category": 4,
-					"name": "mediacodec-auto-rotate",
-					"value": "1"
-				},
-				{
-					"category": 4,
-					"name": "mediacodec-handle-resolution-change",
-					"value": "1"
-				},
-				{
-					"category": 4,
-					"name": "mediacodec-hevc",
-					"value": "1"
-				},
-				{
-					"category": 1,
-					"name": "dns_cache_timeout",
-					"value": "600000000"
+			"name": "HLS",
+			"type": 0,
+			"url": "https://jx.hls.one/?url=",
+			"ext": {
+				"flag": [
+					"qq",
+					"腾讯",
+					"qiyi",
+					"爱奇艺",
+					"奇艺",
+					"youku",
+					"优酷",
+					"mgtv",
+					"芒果",
+					"letv",
+					"乐视",
+					"pptv",
+					"PPTV",
+					"sohu",
+					"bilibili",
+					"哔哩哔哩",
+					"哔哩"
+				],
+				"header": {
+					"User-Agent": "okhttp/4.1.0"
 				}
-			]
+			}
+		},
+		{
+			"name": "m3u8TV",
+			"type": 0,
+			"url": "https://jx.m3u8.tv/jiexi/?url=",
+			"ext": {
+				"flag": [
+					"qq",
+					"腾讯",
+					"qiyi",
+					"爱奇艺",
+					"奇艺",
+					"youku",
+					"优酷",
+					"mgtv",
+					"芒果",
+					"letv",
+					"乐视",
+					"pptv",
+					"PPTV",
+					"sohu",
+					"bilibili",
+					"哔哩哔哩",
+					"哔哩"
+				],
+				"header": {
+					"User-Agent": "okhttp/4.1.0"
+				}
+			}
+		},
+		{
+			"name": "77",
+			"type": 0,
+			"url": "https://jx.77flv.cc/?url=",
+			"ext": {
+				"flag": [
+					"qq",
+					"腾讯",
+					"qiyi",
+					"爱奇艺",
+					"奇艺",
+					"youku",
+					"优酷",
+					"mgtv",
+					"芒果",
+					"letv",
+					"乐视",
+					"pptv",
+					"PPTV",
+					"sohu",
+					"bilibili",
+					"哔哩哔哩",
+					"哔哩"
+				]
+			}
+		},
+		{
+			"name": "咸鱼",
+			"type": 0,
+			"url": "https://jx.xymp4.cc/?url=",
+			"ext": {
+				"flag": [
+					"qq",
+					"腾讯",
+					"qiyi",
+					"爱奇艺",
+					"奇艺",
+					"youku",
+					"优酷",
+					"mgtv",
+					"芒果",
+					"letv",
+					"乐视",
+					"pptv",
+					"PPTV",
+					"sohu",
+					"bilibili",
+					"哔哩哔哩",
+					"哔哩"
+				]
+			}
 		}
 	]
 }
